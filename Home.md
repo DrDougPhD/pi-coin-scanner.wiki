@@ -4,9 +4,17 @@
 
 ## Rename the Raspberry Pi's hostname
 
+    pi@raspberrypi:~ $ cat /etc/hostname
+    piscanner
+
+    pi@raspberrypi:~ $ cat /etc/hosts
+    ...
+    127.0.1.1       piscanner
+    ...
+
 ## Configure the LCD screen
 
-    # @file: /boot/config.txt
+    pi@raspberrypi:~ $ cat /boot/config.txt
     ...
     # uncomment if hdmi display is not detected and composite is being output
     hdmi_force_hotplug=1
