@@ -18,3 +18,7 @@
     hdmi_cvt=1024 600 60 3 0 0 0
     ...
 
+## Software installation
+
+    pi@raspberrypi:~ $ sudo apt-get install vim subversion screen libsane-dev
+
