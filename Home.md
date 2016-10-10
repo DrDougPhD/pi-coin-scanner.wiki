@@ -28,5 +28,5 @@
 
 ## Software installation
 
-    pi@raspberrypi:~ $ sudo apt-get install vim subversion screen libsane-dev
+    pi@raspberrypi:~ $ sudo apt-get install vim subversion screen libsane-dev libsane-hpaio
 
