@@ -1,5 +1,3 @@
-# Setting up your Raspberry Pi to be a Document Scanner
-
 ## Install Raspbian to an SD card
 
 ## Rename the Raspberry Pi's hostname
